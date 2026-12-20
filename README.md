@@ -1,6 +1,6 @@
 # k-dsp-compressor
 
-K1569 · 动态压缩 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1569 · 动态压缩 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 动态范围压缩器，在电平超过阈值时按压缩比(ratio>=1)衰减超出部分并输出精确增益衰减量。
 
@@ -11,7 +11,7 @@ K1569 · 动态压缩 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import dsp_compressor;`：
 
 ```sh
-k add kense-labs/k-dsp-compressor --version "^0.1.0"
+k add kense-labs/k-dsp-compressor --version "^0.1.1"
 k lock
 k audit
 ```
