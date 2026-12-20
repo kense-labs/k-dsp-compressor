@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 动态范围压缩器，在电平超过阈值时按压缩比(ratio>=1)衰减超出部分并输出精确增益衰减量。",
+  "domain": "输入电平、阈值与压缩比(0/1/4)共 24 组动态压缩验证。",
+  "mutant": [
+    "    if req.level <= req.threshold {",
+    "    if req.level <= req.threshold + 50 {"
+  ]
+}
