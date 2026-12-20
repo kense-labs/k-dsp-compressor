@@ -1,6 +1,6 @@
 package {
     name = "dsp_compressor"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1569 K 动态压缩 (图形与媒体 / 信号处理)"

@@ -1,4 +1,4 @@
-namespace core;
+namespace dsp_compressor_core;
 
 import std;
 

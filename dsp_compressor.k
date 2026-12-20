@@ -1,7 +1,7 @@
 namespace dsp_compressor;
 
 import std;
-import .internal.core;
+import .internal.dsp_compressor_core;
 
 struct CompSpec {
     level:     i64 = 800,
@@ -33,6 +33,6 @@ fn compress_level(req: CompSpec&) -> CompResult {
     if req.level <= req.threshold {
         return CompResult { ok: true, rc: 0, out_level: req.level, gain_reduction: 0 };
     }
-    let out = req.threshold + core::compressed_over(req.level - req.threshold, req.ratio);
+    let out = req.threshold + dsp_compressor_core::compressed_over(req.level - req.threshold, req.ratio);
     return CompResult { ok: true, rc: 0, out_level: out, gain_reduction: req.level - out };
 }
