@@ -16,14 +16,14 @@ struct CompResult {
     gain_reduction: i64  = 0,
 }
 
-fn compressor_diagnostic(rc: i64) -> const u8[:] {
+inline fn compressor_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "negative_level_or_threshold"; }
     if rc == 2 { return "invalid_compression_ratio"; }
     return "unknown_error";
 }
 
-fn compress_level(req: CompSpec&) -> CompResult {
+inline fn compress_level(req: CompSpec&) -> CompResult {
     if req.level < 0 || req.threshold < 0 {
         return CompResult { ok: false, rc: 1, .. };
     }
